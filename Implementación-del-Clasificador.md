@@ -22,8 +22,6 @@ El prompt obliga al modelo a dar como respuesta únicamente P, N o NEU.
 
 ---
 
-## Evaluacion-con-Pandas-y-Polars.md
-
 # Evaluación con Pandas y Polars
 
 ## Clasificador usando `pandas`
