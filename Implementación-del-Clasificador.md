@@ -30,11 +30,13 @@ def clasificador(df, cantidad):
     subset = df.head(cantidad).copy()
     subset["polaridad2"] = subset["feedback"].apply(modelo)
     return subset
-
+```
 ## Clasificador usando `polars`
+```python
 def clasificador2(df, cantidad):
     subset = df.head(cantidad)
     resultado = subset.with_columns(
         pl.col("feedback").apply(modelo).alias("polaridad2")
     )
     return resultado
+```
