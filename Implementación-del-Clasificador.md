@@ -16,15 +16,15 @@ Clasificación:"""
         "stream": False
     })
     return response.json()["response"].strip() if response.status_code == 200 else "Error"
-
+```
 El prompt obliga al modelo a dar como respuesta únicamente P, N o NEU.
 
 
 ---
 
-## 📘 `Evaluacion-con-Pandas-y-Polars.md`
+## Evaluacion-con-Pandas-y-Polars.md
 
-# 📈 Evaluación con Pandas y Polars
+# Evaluación con Pandas y Polars
 
 ## Clasificador usando `pandas`
 ```python
@@ -33,6 +33,7 @@ def clasificador(df, cantidad):
     subset["polaridad2"] = subset["feedback"].apply(modelo)
     return subset
 
+## Clasificador usando `polars`
 def clasificador2(df, cantidad):
     subset = df.head(cantidad)
     resultado = subset.with_columns(
