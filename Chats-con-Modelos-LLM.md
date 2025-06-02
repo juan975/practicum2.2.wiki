@@ -1,8 +1,3 @@
-## Chats-con-Modelos-LLM.md
-
-
-#  Chats con Modelos LLM
-
 Este módulo contiene aplicaciones creadas con Streamlit para interactuar con modelos LLM especializados.
 
 ## 🔸 Mistral – `app.py`
