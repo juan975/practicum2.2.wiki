@@ -1,5 +1,5 @@
 ### Estructura de carpetas
-`.
+.
 ├── Chat2/
 │   ├── app.py
 │   └── pages/
@@ -9,7 +9,7 @@
 │   ├── clasificador.ipynb
 │   └── data/
 │       └── data_entrenada_propia_GP.ods
-`
+
 * Chat2/: Aplicaciones en Streamlit para probar los LLM (Mistral, LLaMA, Qwen)
 
 * Clasificador/: Script en Jupyter para análisis de polaridad de sentimientos
